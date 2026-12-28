@@ -1,0 +1,20 @@
+{
+  "apps": [
+    {
+      "title": "Fretboard Chart Builder",
+      "desc": "Chord diagrams, audio playback, and chart building for iPad and desktop.",
+      "url": "https://tommytwotap.github.io/fretboard-chart-builder",
+      "tag": "Web App"
+    }
+  ],
+  "videos": [],
+  "music": [
+    {
+      "title": "Jeff Beck — Blow by Blow",
+      "desc": "Essential guitar-led jazz-fusion benchmark.",
+      "url": "https://music.youtube.com",
+      "tag": "Album"
+    }
+  ],
+  "ebooks": []
+}
