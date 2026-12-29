@@ -17,5 +17,12 @@
       "tag": "Album"
     }
   ],
-  "ebooks": []
+  "ebooks": [
+ {
+   "title": "Rules for Rulers",
+      "desc": "How rulers are ruled by the keys to power.",
+      "url": "https://www.youtube.com/watch?v=rStL7niR7gs",
+      "tag": "Concepts"
+ }
+  ]
 }
