@@ -58,5 +58,77 @@
                        "url":  "https://drive.google.com/file/d/1Y9p4qURwx_O-EBKoVs784eLiuWpg5GdD/view?usp=drive_link",
                        "tag":  "Concepts"
                    }
-               ]
+               ],
+    "music instruction":  [
+                              {
+                                  "title":  "Things I\u0027ve Learned From Barry Harris",
+                                  "desc":  "Chris Parks describing things he learned from Barry Harris.",
+                                  "url":  "https://www.youtube.com/@thingsivelearnedfrombarryh2616",
+                                  "tag":  "Instruction"
+                              }
+                          ],
+    "backing tracks":  [
+                           {
+                               "title":  "Joy Spring",
+                               "desc":  "Joy Spring",
+                               "url":  "https://www.youtube.com/watch?v=F9DcVCDWiBs\u0026pp=ygUccGhpbCB3aWxraW5zb24gYmFja2luZyB0cmFjaw%3D%3D",
+                               "tag":  "Backing Track"
+                           },
+                           {
+                               "title":  "Cherokee",
+                               "desc":  "170 bpm",
+                               "url":  "https://www.youtube.com/watch?v=7OQrbf--a8o\u0026t=535s\u0026pp=ygUlcGhpbCB3aWxraW5zb24gYmFja2luZyB0cmFjayBjaGVyb2tlZQ%3D%3D",
+                               "tag":  "Backing Track"
+                           },
+                           {
+                               "title":  "Cherokee",
+                               "desc":  "210 bpm",
+                               "url":  "https://www.youtube.com/watch?v=HEPW10N0YS0\u0026pp=ygUmcGhpbCB3aWxraW5zb24gYmFja2luZyB0cmFjayBjaGVyb2tlZSA%3D",
+                               "tag":  "Backing Track"
+                           },
+                           {
+                               "title":  "Ceora",
+                               "desc":  "Ceora",
+                               "url":  "https://www.youtube.com/watch?v=ts3gS7_Umug\u0026pp=ygUTYmFja2luZyB0cmFjayBjZW9yYQ%3D%3D",
+                               "tag":  "Backing Track"
+                           },
+                           {
+                               "title":  "Bloomdido",
+                               "desc":  "Bloomdido",
+                               "url":  "https://www.youtube.com/watch?v=M46i3p5xBy8\u0026pp=ygUXYmFja2luZyB0cmFjayBibG9vbWRpZG8%3D",
+                               "tag":  "Backing Track"
+                           },
+                           {
+                               "title":  "Sandu",
+                               "desc":  "Sandu",
+                               "url":  "https://www.youtube.com/watch?v=PHgMO5iOjkA\u0026pp=ygUkYmFja2luZyB0cmFjayBzYW5kdSBzaW1vbiBwZXRlciBraW5n",
+                               "tag":  "Backing Track"
+                           },
+                           {
+                               "title":  "This Masquerade",
+                               "desc":  "This Masquerade",
+                               "url":  "https://www.youtube.com/watch?v=GFutxSnvUPs\u0026pp=ygUedGhpcyBtYXNxdWVyYWRlIGRpeG11c2ljc3R1ZGlv",
+                               "tag":  "Backing Track"
+                           },
+                           {
+                               "title":  "Mr. Magic",
+                               "desc":  "Mr. Magic",
+                               "url":  "https://www.youtube.com/watch?v=IgjKcMMN6fU\u0026pp=ygUmcGhpbCB3aWxraW5zb24gYmFja2luZyB0cmFjayBtci4gbWFnaWM%3D",
+                               "tag":  "Backing Track"
+                           },
+                           {
+                               "title":  "Mr. Magic (Another backing Track",
+                               "desc":  "Mr. Magic (Another backing Track",
+                               "url":  "https://www.youtube.com/watch?v=KO7QFSc-TVM\u0026pp=ygUmcGhpbCB3aWxraW5zb24gYmFja2luZyB0cmFjayBtci4gbWFnaWPSBwkJ8wgBhyohjO8%3D",
+                               "tag":  "Backing Track"
+                           }
+                       ],
+    "song":  [
+                 {
+                     "title":  "Pure Imagination",
+                     "desc":  "Pure Imagination",
+                     "url":  "https://youtu.be/9W-_uXK-WZo?is=jm0BUbYtf4V2kqrx",
+                     "tag":  "Song"
+                 }
+             ]
 }
