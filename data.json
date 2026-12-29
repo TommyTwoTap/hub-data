@@ -1,28 +1,26 @@
 {
-  "order": ["apps", "videos", "music", "ebooks"],
-  "apps": [
-    {
-      "title": "Fretboard Chart Builder",
-      "desc": "Chord diagrams, audio playback, and chart building for iPad and desktop.",
-      "url": "https://tommytwotap.github.io/fretboard-chart-builder",
-      "tag": "Web App"
-    }
-  ],
-  "videos": [],
-  "music": [
-    {
-      "title": "Jeff Beck — Blow by Blow",
-      "desc": "Essential guitar-led jazz-fusion benchmark.",
-      "url": "https://music.youtube.com/watch?v=LzJ2WA-ubMM&list=OLAK5uy_kL6qrP0dBYCheaUPJujcz-gi8vCtaXVPs",
-      "tag": "Album"
-    }
-  ],
-  "ebooks": [
- {
-   "title": "Rules for Rulers",
-      "desc": "How rulers are ruled by the keys to power.",
-      "url": "https://www.youtube.com/watch?v=rStL7niR7gs",
-      "tag": "Concepts"
- }
-  ]
+    "apps":  [
+                 {
+                     "title":  "Fretboard Chart Builder",
+                     "desc":  "Chord diagrams audio playback and chart building for iPad and desktop.",
+                     "url":  "https://tommytwotap.github.io/fretboard-chart-builder",
+                     "tag":  "Web App"
+                 }
+             ],
+    "music":  [
+                  {
+                      "title":  "Jeff Beck — Blow by Blow",
+                      "desc":  "Essential guitar-led jazz-fusion benchmark.",
+                      "url":  "https://music.youtube.com/watch?v=LzJ2WA-ubMM\u0026list=OLAK5uy_kL6qrP0dBYCheaUPJujcz-gi8vCtaXVPs",
+                      "tag":  "Album"
+                  }
+              ],
+    "ebooks":  [
+                   {
+                       "title":  "Rules for Rulers",
+                       "desc":  "How rulers are ruled by the keys to power.",
+                       "url":  "https://www.youtube.com/watch?v=rStL7niR7gs",
+                       "tag":  "Concepts"
+                   }
+               ]
 }
