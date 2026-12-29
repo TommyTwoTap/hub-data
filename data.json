@@ -1,4 +1,10 @@
 {
+    "order":  [
+                  "apps",
+                  "videos",
+                  "music",
+                  "ebooks"
+              ],
     "apps":  [
                  {
                      "title":  "Fretboard Chart Builder",
@@ -20,6 +26,30 @@
                        "title":  "Rules for Rulers",
                        "desc":  "How rulers are ruled by the keys to power.",
                        "url":  "https://www.youtube.com/watch?v=rStL7niR7gs",
+                       "tag":  "Concepts"
+                   },
+                   {
+                       "title":  "The Prince by Niccolo Machiavelli",
+                       "desc":  "Audiobook mp3",
+                       "url":  "https://drive.google.com/file/d/1LYPUDe1lEUlgin5Q9CMTwy9K2cdT7Gzp/view?usp=drive_link",
+                       "tag":  "Concepts"
+                   },
+                   {
+                       "title":  "Chaos",
+                       "desc":  "James Gleick",
+                       "url":  "https://drive.google.com/file/d/1dEVU9PKi-es6l1S9kPqr2nWaM1Yb2Kqk/view?usp=drive_link",
+                       "tag":  "Concepts"
+                   },
+                   {
+                       "title":  "Man\u0027s Search for Meaning",
+                       "desc":  "Viktor Frankl",
+                       "url":  "https://drive.google.com/file/d/1WinFLqjlgtgO24d27e2auwJ7WhDf4Bji/view?usp=drive_link",
+                       "tag":  "Concepts"
+                   },
+                   {
+                       "title":  "Dictators Handbook",
+                       "desc":  "Why Bad Behavior Is Almost Always Good Politics",
+                       "url":  "https://drive.google.com/file/d/1Y9p4qURwx_O-EBKoVs784eLiuWpg5GdD/view?usp=drive_link",
                        "tag":  "Concepts"
                    }
                ]
