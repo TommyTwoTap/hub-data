@@ -10,13 +10,13 @@
                      "title":  "Fretboard Chart Builder",
                      "desc":  "Chord diagrams audio playback and chart building for iPad and desktop.",
                      "url":  "https://tommytwotap.github.io/fretboard-chart-builder",
-                     "tag":  "Web App"
+                     "tag":  "Guitar"
                  }
              ],
     "music":  [
                   {
                       "title":  "Jeff Beck — Blow by Blow",
-                      "desc":  "Essential guitar-led jazz-fusion benchmark.",
+                      "desc":  "Essential guitar-led jazz-fusion Classic",
                       "url":  "https://music.youtube.com/watch?v=LzJ2WA-ubMM\u0026list=OLAK5uy_kL6qrP0dBYCheaUPJujcz-gi8vCtaXVPs",
                       "tag":  "Album"
                   },
@@ -30,15 +30,9 @@
     "ebooks":  [
                    {
                        "title":  "Rules for Rulers",
-                       "desc":  "How rulers are ruled by the keys to power.",
+                       "desc":  "How rulers are ruled by the keys to power. Derived from Dictators Handbook",
                        "url":  "https://www.youtube.com/watch?v=rStL7niR7gs",
-                       "tag":  "Concepts"
-                   },
-                   {
-                       "title":  "The Prince by Niccolo Machiavelli",
-                       "desc":  "Audiobook mp3",
-                       "url":  "https://drive.google.com/file/d/1LYPUDe1lEUlgin5Q9CMTwy9K2cdT7Gzp/view?usp=drive_link",
-                       "tag":  "Concepts"
+                       "tag":  "Politics"
                    },
                    {
                        "title":  "Chaos",
@@ -50,15 +44,23 @@
                        "title":  "Man\u0027s Search for Meaning",
                        "desc":  "Viktor Frankl",
                        "url":  "https://drive.google.com/file/d/1WinFLqjlgtgO24d27e2auwJ7WhDf4Bji/view?usp=drive_link",
-                       "tag":  "Concepts"
+                       "tag":  "Psych/Phil"
                    },
                    {
                        "title":  "Dictators Handbook",
                        "desc":  "Why Bad Behavior Is Almost Always Good Politics",
                        "url":  "https://drive.google.com/file/d/1Y9p4qURwx_O-EBKoVs784eLiuWpg5GdD/view?usp=drive_link",
-                       "tag":  "Concepts"
+                       "tag":  "Politics"
                    }
                ],
+    "audiobook":  [
+                      {
+                          "title":  "The Prince by Niccolo Machiavelli",
+                          "desc":  "Audiobook mp3",
+                          "url":  "https://drive.google.com/file/d/1LYPUDe1lEUlgin5Q9CMTwy9K2cdT7Gzp/view?usp=drive_link",
+                          "tag":  "Politics"
+                      }
+                  ],
     "music instruction":  [
                               {
                                   "title":  "Things I\u0027ve Learned From Barry Harris",
