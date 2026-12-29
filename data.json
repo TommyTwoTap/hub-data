@@ -1,4 +1,5 @@
 {
+  "order": ["apps", "videos", "music", "ebooks"],
   "apps": [
     {
       "title": "Fretboard Chart Builder",
@@ -12,7 +13,7 @@
     {
       "title": "Jeff Beck — Blow by Blow",
       "desc": "Essential guitar-led jazz-fusion benchmark.",
-      "url": "https://www.youtube.com/watch?v=7XoHwVL8hFw",
+      "url": "https://music.youtube.com",
       "tag": "Album"
     }
   ],
